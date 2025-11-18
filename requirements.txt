@@ -1,0 +1,6 @@
+streamlit
+streamlit-webrtc
+pymysql
+werkzeug
+pandas
+fpdf

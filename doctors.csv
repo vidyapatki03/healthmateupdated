@@ -1,0 +1,16 @@
+
+---
+
+### === file: doctors.csv ===
+```csv
+name,specialization,degree,city,phone,experience,fee
+Dr. Amit Sharma,Cardiologist,MD,Delhi,+91-9876543210,15,800
+Dr. Priya Patel,Neurologist,DM,Mumbai,+91-9876543211,12,900
+Dr. Rajesh Kumar,Orthopedic,MS,Bangalore,+91-9876543212,10,700
+Dr. Sneha Joshi,Dermatologist,MD,Pune,+91-9876543213,8,600
+Dr. Arjun Mehta,Pediatrician,DCH,Hyderabad,+91-9876543214,9,650
+Dr. Kavita Rao,Gynecologist,MD,Chennai,+91-9876543215,14,750
+Dr. Rohan Desai,ENT Specialist,MS,Ahmedabad,+91-9876543216,11,700
+Dr. Neha Verma,Psychiatrist,MD,Jaipur,+91-9876543217,7,850
+Dr. Manish Gupta,Urologist,MCh,Indore,+91-9876543218,13,950
+Dr. Anjali Singh,Oncologist,DM,Kolkata,+91-9876543219,16,1000
