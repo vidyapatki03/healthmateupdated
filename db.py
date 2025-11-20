@@ -4,7 +4,7 @@ DB_CONFIG = {
     "host": "localhost",
     "user": "root",  
     "password": "root",  
-    "database": "healthmate_vidya",  # ✅ Use underscore instead of hyphen for MySQL compatibility
+    "database": "healthmate_vidya",  
     "cursorclass": pymysql.cursors.DictCursor
 }
 

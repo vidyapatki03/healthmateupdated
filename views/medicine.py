@@ -1,5 +1,5 @@
+#medicine.py
 import streamlit as st
-
 def medicine_view():
     st.title(" Medicine Information")
     st.write("Browse medicines, add them to your cart, and place an order.")

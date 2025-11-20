@@ -56,6 +56,6 @@ def appointment_view():
             )
             st.success(" Appointment booked successfully!")
 
-            # 🔔 Optional: Notify doctor (placeholder)
+            #  Optional: Notify doctor (placeholder)
             st.info(f"Doctor {selected_doc['name']} has been notified of your appointment.")
 

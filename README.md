@@ -1,10 +1,10 @@
-# Health Mate 🏥
+# Health Mate 
 
 A professional healthcare web app built with Streamlit and MySQL. Supports authentication, appointment booking, lab tests, medicine ordering, virtual checkups, and a home remedies chatbot.
 
 ---
 
-## 🚀 How to Run (Exact Commands)
+##  How to Run (Exact Commands)
 
 ```bash
 # Step 1: Create virtual environment
